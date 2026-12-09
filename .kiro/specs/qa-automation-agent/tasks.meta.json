@@ -1,0 +1,372 @@
+{
+  "pbtResults": {
+    "2.2 Write property test for State Store atomic write (Property 5 — partial)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795504073098
+    }
+  },
+  "executionHistory": {
+    "1. Initialize project structure and core TypeScript interfaces": [
+      {
+        "executionId": "e0839e00-42af-4494-9aba-34901394a14d",
+        "chatSessionId": "sess_0516f3d0-9077-46e6-b733-2280ff0e426a",
+        "timestamp": 1795500869910
+      },
+      {
+        "executionId": "e0839e00-42af-4494-9aba-34901394a14d",
+        "chatSessionId": "sess_0516f3d0-9077-46e6-b733-2280ff0e426a",
+        "timestamp": 1795501316686
+      }
+    ],
+    "2.1 Implement `StateStore` class with atomic JSON read/write (write to `.tmp`, then `fs.rename`)": [
+      {
+        "executionId": "23a2611c-4dbe-4620-949d-f7962a95ccc5",
+        "chatSessionId": "sess_89acedfe-ae4a-4f7d-9c9f-563fa49c9941",
+        "timestamp": 1795501330193
+      },
+      {
+        "executionId": "23a2611c-4dbe-4620-949d-f7962a95ccc5",
+        "chatSessionId": "sess_89acedfe-ae4a-4f7d-9c9f-563fa49c9941",
+        "timestamp": 1795502203096
+      },
+      {
+        "executionId": "e2a3149e-c3fb-468d-a68a-cd6f3117f5a8",
+        "chatSessionId": "sess_0516f3d0-9077-46e6-b733-2280ff0e426a",
+        "timestamp": 1795504570509
+      },
+      {
+        "executionId": "e2a3149e-c3fb-468d-a68a-cd6f3117f5a8",
+        "chatSessionId": "sess_0516f3d0-9077-46e6-b733-2280ff0e426a",
+        "timestamp": 1795504691400
+      }
+    ],
+    "2.2 Write property test for State Store atomic write (Property 5 — partial)": [
+      {
+        "executionId": "43c9f148-8c36-4d0f-9841-2bca79a63e33",
+        "chatSessionId": "sess_18b36129-a2b0-4bda-9003-67d5aa63f64b",
+        "timestamp": 1795502224185
+      },
+      {
+        "executionId": "43c9f148-8c36-4d0f-9841-2bca79a63e33",
+        "chatSessionId": "sess_18b36129-a2b0-4bda-9003-67d5aa63f64b",
+        "timestamp": 1795504089711
+      }
+    ],
+    "2. Implement the State Store": [
+      {
+        "executionId": "43c9f148-8c36-4d0f-9841-2bca79a63e33",
+        "chatSessionId": "sess_18b36129-a2b0-4bda-9003-67d5aa63f64b",
+        "timestamp": 1795504089821
+      }
+    ],
+    "3.1 Implement `CredentialStore` class using `keytar` with environment-variable fallback": [
+      {
+        "executionId": "d34a9648-0ecc-41d7-80c7-3a9103bcc9ce",
+        "chatSessionId": "sess_f36f2cf5-11d8-4e47-aa7c-cb42dd3164ad",
+        "timestamp": 1795504106535
+      },
+      {
+        "executionId": "d34a9648-0ecc-41d7-80c7-3a9103bcc9ce",
+        "chatSessionId": "sess_f36f2cf5-11d8-4e47-aa7c-cb42dd3164ad",
+        "timestamp": 1795504550908
+      }
+    ],
+    "3. Implement the Credential Store": [
+      {
+        "executionId": "d34a9648-0ecc-41d7-80c7-3a9103bcc9ce",
+        "chatSessionId": "sess_f36f2cf5-11d8-4e47-aa7c-cb42dd3164ad",
+        "timestamp": 1795504551019
+      }
+    ],
+    "5.2 Implement approval gate logic within the FSM": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505069555
+      },
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505976146
+      },
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795506119164
+      }
+    ],
+    "6. Checkpoint — Core infrastructure complete": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505069703
+      },
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795506122684
+      },
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795506157652
+      }
+    ],
+    "7.1 Implement `OllamaClient` with health check and streaming generation": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505069835
+      },
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795506161352
+      }
+    ],
+    "8.1 Implement test case generation logic": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505069989
+      }
+    ],
+    "9.1 Implement `JiraClient` with issue type detection and issue creation": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505070129
+      }
+    ],
+    "9.2 Implement idempotent ticket creation loop": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505070282
+      }
+    ],
+    "10.1 Generate Playwright TypeScript project scaffold": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505070402
+      }
+    ],
+    "10.2 Generate Page Object and test files from approved test cases": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505070490
+      }
+    ],
+    "10.3 Run generated tests and capture results": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505070638
+      }
+    ],
+    "11.1 Implement report generation helper": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505070767
+      }
+    ],
+    "12.1 Implement `GitHubClient` with secret scan and commit/push": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505070854
+      }
+    ],
+    "12.2 Enforce `.gitignore` protection before any git operation": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505070985
+      }
+    ],
+    "12.3 Implement idempotent push phase": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505071105
+      }
+    ],
+    "13. Checkpoint — Agent backend complete": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505071212
+      }
+    ],
+    "14.1 Implement `JenkinsClient` with installation detection and credential configuration": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505071307
+      }
+    ],
+    "14.2 Generate `Dockerfile` and `Jenkinsfile`": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505071398
+      }
+    ],
+    "14.3 Implement pipeline job creation and initial build trigger": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505071780
+      }
+    ],
+    "15.1 Implement build status polling loop": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505071877
+      }
+    ],
+    "15.2 Implement connectivity warning for Jenkins outages": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505071969
+      }
+    ],
+    "16.1 Implement Express REST API on port 3001": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505072065
+      }
+    ],
+    "16.2 Implement WebSocket namespace `/ws` on port 3001": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505072186
+      }
+    ],
+    "17.1 Wire `CredentialStore.scan()` into every log-write path": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505072355
+      }
+    ],
+    "18.1 Set up Vite + React + TypeScript dashboard in `dashboard/`": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505072428
+      }
+    ],
+    "18.2 Implement the six dashboard sections": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505072656
+      }
+    ],
+    "18.3 Implement Cancel, Retry, and Resume controls": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505072808
+      }
+    ],
+    "18.4 Implement real-time state updates via WebSocket": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505072888
+      }
+    ],
+    "19.1 Implement project switch guard": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505072982
+      }
+    ],
+    "19.2 Implement project archiving on new-project initiation": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505073113
+      }
+    ],
+    "20. Final checkpoint — Full integration": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505073223
+      }
+    ],
+    "4.1 Implement validator functions for each config field (URL format, non-empty string, project key `^[A-Z][A-Z0-9]+$`)": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505080560
+      },
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505492038
+      }
+    ],
+    "4.2 Implement config collection logic in the Workflow Engine stub": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505083775
+      },
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505495472
+      }
+    ],
+    "4.3 Write unit tests for config field validators": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505502327
+      },
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505540464
+      }
+    ],
+    "4. Implement config field validators and Project Config collection": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505540618
+      }
+    ],
+    "5.1 Implement the FSM transition table for all ten phases (`CONFIG` → `TEST_GEN` → `JIRA` → `GATE_CODEGEN` → `CODEGEN` → `GATE_GITHUB` → `GITHUB` → `JENKINS` → `MONITOR` → `DONE`)": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505544138
+      },
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795505972445
+      }
+    ],
+    "5. Implement the Workflow Engine finite state machine": [
+      {
+        "executionId": "c18bc986-333b-4e45-a7c8-0f6b422ef402",
+        "chatSessionId": "sess_d22ce489-f024-436b-bad5-738388294f7f",
+        "timestamp": 1795506119298
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "qa-automation-agent",
+  "version": "1.0.0",
+  "description": "Locally-operated AI-powered QA automation agent",
+  "private": true,
+  "workspaces": [
+    "agent",
+    "dashboard"
+  ],
+  "scripts": {
+    "agent": "npm run agent --workspace=agent",
+    "build": "npm run build --workspace=agent && npm run build --workspace=dashboard",
+    "test": "npm run test --workspace=agent"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
