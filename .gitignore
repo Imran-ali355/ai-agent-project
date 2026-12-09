@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+agent/dist/
+dashboard/dist/
+
+# Environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# QA Agent state (never commit — contains project data and partial secrets)
+.kiro-state/
+
+# Allure output (regenerated on each test run)
+allure-results/
+allure-report/
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# OS artefacts
+.DS_Store
+Thumbs.db
